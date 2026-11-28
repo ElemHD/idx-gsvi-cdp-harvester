@@ -1,0 +1,41 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+config.json
+!config.example.json
+credentials.json
+*.pem
+*.key
+
+# Raw KSEI Snapshots & Harvested Datasets
+Balancepos*.txt
+Balancepos*.csv
+*.csv
+*.dta
+*.xlsx
+*.sqlite
+*.sqlite3
+*.db
+*.log
+raw_data/
+
+# Python Cache & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Browser Profiles & Logs
+chrome_profile/
+.chrome_gsvi_debug_profile/
+
+# Archive Outputs
+*-github-ready.zip
+
+# OS Metadata
+.DS_Store
+Thumbs.db
